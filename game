@@ -1,0 +1,28 @@
+def sum(a, b):
+    return (a + b)
+a = int(input('Enter 1st number: '))
+b = int(input('Enter 2nd number: '))
+print(f'Sum of {a} and {b} is {sum(a, b)}') 
+8 
+defp = a + b
+if defp >= 6:
+   print("op")
+elif defp >= 5:
+   print("axe") 
+   
+if defp >= 6:
+    print("no axe")
+elif defp >= 5:
+    c = int(input('Enter 1st number: ')) 
+if defp >= 6:
+    print("")
+elif defp >= 5:
+    d = int(input('Enter 2nd number: '))
+print(f'Sum of {c} and {d} is {sum(c, d)}') 
+fgyt = c + d
+if fgyt >= 509:
+    print("lost https://www.youtube.com/watch?v=")
+elif fgyt >= 508:
+    print("beast removed eOMy")
+else:
+    print("lost. ajxSpe8")
